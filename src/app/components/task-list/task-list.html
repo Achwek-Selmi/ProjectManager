@@ -1,0 +1,15 @@
+<div class="space-y-3">
+  <p class="text-sm font-bold text-gray-800">Tâches :</p>
+  
+  @for (task of tasks; track task.title) {
+    <div [class]="'p-3 border-l-4 bg-gray-50 rounded-r shadow-sm flex justify-between items-center ' + getStatusColor(task.status)">
+      <div>
+        <h4 class="font-bold text-sm">{{ task.title }}</h4>
+        <p class="text-xs text-gray-400 italic font-medium">Priorité: {{ task.priority }}</p>
+      </div>
+      <span class="text-[10px] px-2 py-1 bg-white border border-gray-200 rounded text-gray-500">
+        {{ task.status }}
+      </span>
+    </div>
+  }
+</div>
